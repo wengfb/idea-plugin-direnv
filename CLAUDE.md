@@ -1,14 +1,14 @@
-# Direnv Pro Clone
+# Direnv IntelliJ Plugin
 
 ## 项目概述
 
 当前目录是一个独立的 **IntelliJ Platform 插件项目**，使用 **Gradle + Kotlin** 构建。
-目标是在没有 DirEnv Pro 源码的前提下，复刻它公开可见的核心行为。
+目标是实现一个支持从 `.envrc` 加载并应用 direnv 环境变量的 IntelliJ 插件。
 
 当前插件信息：
 
 - 插件 ID：`com.example.direnvproclone`
-- 插件名称：`Direnv Pro Clone`
+- 插件名称：`Direnv IntelliJ Plugin`
 
 ## 技术栈
 
@@ -36,7 +36,7 @@
 
 生成的可安装插件包：
 
-- `build/distributions/direnv-pro-clone-0.1.0.zip`
+- `build/distributions/direnv-intellij-plugin-0.1.0.zip`
 
 ## 兼容性说明
 

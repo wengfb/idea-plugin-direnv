@@ -65,7 +65,7 @@ Useful tasks:
 The packaged plugin zip is generated at:
 
 ```text
-build/distributions/direnv-pro-clone-0.1.0.zip
+build/distributions/direnv-intellij-plugin-0.1.0.zip
 ```
 
 ## Development details

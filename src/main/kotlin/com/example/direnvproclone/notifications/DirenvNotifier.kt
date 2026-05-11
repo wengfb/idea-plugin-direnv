@@ -6,7 +6,7 @@ import com.intellij.notification.NotificationType
 import com.intellij.openapi.project.Project
 
 object DirenvNotifier {
-    private const val GROUP_ID = "Direnv Pro Clone"
+    private const val GROUP_ID = "Direnv IntelliJ Plugin"
 
     fun info(project: Project, message: String) {
         NotificationGroupManager.getInstance()
