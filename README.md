@@ -1,8 +1,6 @@
-# Direnv Pro Clone
+# Direnv IntelliJ Plugin
 
-Direnv Pro Clone is an IntelliJ Platform plugin that loads environment variables from a project's root `.envrc`, reloads them after saves, and syncs them into existing run configurations.
-
-This project is a public clone of the visible core behavior of Direnv Pro, implemented without access to the original source code.
+This project is an IntelliJ Platform plugin that loads environment variables from a project's root `.envrc`, reloads them after saves, and syncs them into existing run configurations.
 
 ## Features
 
