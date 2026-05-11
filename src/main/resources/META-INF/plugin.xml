@@ -1,0 +1,33 @@
+<idea-plugin>
+    <id>com.example.direnvproclone</id>
+    <name>Direnv Pro Clone</name>
+    <vendor>Local</vendor>
+
+    <description><![CDATA[
+    Loads direnv environment variables from .envrc files, reloads them on save, and syncs them into run configurations.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <notificationGroup id="Direnv Pro Clone" displayType="BALLOON"/>
+        <projectService serviceImplementation="com.example.direnvproclone.services.DirenvProjectService"/>
+        <postStartupActivity implementation="com.example.direnvproclone.listeners.ProjectOpenActivity"/>
+    </extensions>
+
+    <applicationListeners>
+        <listener
+                class="com.example.direnvproclone.listeners.EnvrcSaveListener"
+                topic="com.intellij.openapi.fileEditor.FileDocumentManagerListener"/>
+    </applicationListeners>
+
+    <actions>
+        <action
+                id="DirenvProClone.LoadDirenv"
+                class="com.example.direnvproclone.actions.LoadDirenvAction"
+                text="Load Direnv"
+                description="Load environment variables from a .envrc file">
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
